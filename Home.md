@@ -10,4 +10,4 @@ Welcome to the Hoard_And_Store wiki!
 | Abdulaziz Issa| aissa1| lil-coderr |    
 | Bassam Dakhel | bdakhel | bdakhel|    
 | Jugal Patel | jugal2| jugalp10|    
-| Deepak Paudel| npham| PhamNamSon|    
+| PhamNamSon | npham| PhamNamSon|    
