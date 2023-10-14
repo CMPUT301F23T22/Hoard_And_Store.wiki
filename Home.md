@@ -6,7 +6,7 @@ Welcome to the Hoard_And_Store wiki!
 | Name | CCID | GitHub |
 | -----| -----|--------|
 | Deepak Paudel| dpaudel | paudeldeepak |
-| Logan | kosedy| koss24 |    
+| Logan Kosedy | kosedy| koss24 |    
 | Abdulaziz Issa| aissa1| lil-coderr |    
 | Bassam Dakhel | bdakhel | bdakhel|    
 | Jugal Patel | jugal2| jugalp10|    
