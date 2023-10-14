@@ -10,7 +10,7 @@ Welcome to the Hoard_And_Store wiki!
 | Abdulaziz Issa| aissa1| lil-coderr |    
 | Bassam Dakhel | bdakhel | bdakhel|    
 | Jugal Patel | jugal2| jugalp10|    
-| PhamNamSon | npham| PhamNamSon| 
+| Nam Son Pham| npham| PhamNamSon| 
 
 ## Meeting Minutes
 [2023‐10‐14](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/Meeting-2023%E2%80%9010%E2%80%9014)
