@@ -1,5 +1,17 @@
 # CRC Cards
 
+## Owner
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| add an item to my items | Item |
+| edit items 
+| update items
+| veiw items 
+| delete items 
+|
+
+
 ## Item
 
 | Responsibilities | Collaborators |
