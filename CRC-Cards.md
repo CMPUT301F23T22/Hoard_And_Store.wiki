@@ -18,9 +18,9 @@
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Purchase Date    | 
+| Purchase Date    | ItemsListActivity
 | Item Description | 
-| Make | Tag
+| Make | 
 | Model
 | Serial #
 | Value
@@ -31,7 +31,7 @@
 ## ItemsListActivity
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Displays each item’s Purchase date, Description, Value, Tags, make and mode | items
+| Displays each item’s Purchase date, Description, Value, Tags, make and mode | Item
 | totals estimated value of SHOWN items in list of items | tags
 | Request item list be sorted from ItemDBConnector (sort by tags, <br/>date, description, make, or value) | ItemDBController
 | Create a filter request to ItemDBController for certain tags, make, <br/>date range, description keywords
@@ -45,7 +45,8 @@
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
 | Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>    Scanner tags, and photos | ItemDBController
-| Populates screen with the selected items info | Scanner|                                                       
+| Populates screen with the selected items info | Scanner|  
+||| Item                                                     
 
 
 ## ItemAddActivity
@@ -54,14 +55,15 @@
 | Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags for item | 
 | Request Item to be added | Scanner|  
 ||ItemDBController|
+||| Item
 
 ##ItemDBController
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Update Item list when operations are performed | ItemArrayAdapter
-| Performs DB query for Item deletion||
-| Performs DB query for Item Edit||
-| Performs DB query for Item Addition||
+| Update Item list when operations are performed | ItemDBConnector
+| Performs DB query for Item deletion|| Item
+| Performs DB query for Item Edit|| ItemAddActivity
+| Performs DB query for Item Addition|| ItemEditDeleteActivity
 | Sorts current item list with sort request ||
 | Filters current item list with filter request ||
 | Data validation for DB writes ||
