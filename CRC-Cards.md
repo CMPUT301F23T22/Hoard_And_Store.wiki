@@ -35,30 +35,23 @@
 | totals estimated value of SHOWN items in list of items | tags
 | Request item list be sorted from ItemDBConnector (sort by tags, <br/>date, description, make, or value) | ItemDBController
 | Create a filter request to ItemDBController for certain tags, make, <br/>date range, description keywords
-| Navigate   to edit activity | |
+| Navigate to edit activity | |
 | Bulk Delete items | |
 | Navigate to Add activity | |
---
-
-
-
-
-
-| filter by tags
 
 
 
 ## ItemEditDeleteActivity
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>    Scanner tags, and photos | ItemListActivity
+| Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>    Scanner tags, and photos | ItemDBController
 | Populates screen with the selected items info | Scanner|                                                       
 
 
 ## ItemAddActivity
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags for item | ItemListActivity
+| Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags for item | 
 | Request Item to be added | Scanner|  
 ||ItemDBController|
 
