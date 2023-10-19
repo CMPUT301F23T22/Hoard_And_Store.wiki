@@ -1,21 +1,19 @@
 # CRC Cards
 
 ## Owner
-
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Household and owner details | UserProfile |
 | manage items | Items
-| manage itemslists | itemslists 
+| manage itemslists | ItemsListActivity
+||| ItemDB 
 
 ## UserProfile
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | store and validate user details(like username) | owner |
 
-
 ## Item
-
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Purchase Date    | ItemsListActivity
@@ -31,31 +29,31 @@
 ## ItemsListActivity
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Displays each item’s Purchase date, Description, Value, Tags, make and mode | Item
-| totals estimated value of SHOWN items in list of items | tags
+| Displays each item’s Purchase date, Description, Value, Tags, make and model | Item
+| totals the estimated value of SHOWN items in the list of items | tags
 | Request item list be sorted from ItemDBConnector (sort by tags, <br/>date, description, make, or value) | ItemDBController
 | Create a filter request to ItemDBController for certain tags, make, <br/>date range, description keywords
 | Navigate to edit activity | |
-| Bulk Delete items | |
-| Navigate to Add activity | |
+| Bulk Delete items (request to ItemDBController | |
+| Navigate to Add activity | | 
 
 
 
 ## ItemEditDeleteActivity
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>    Scanner tags, and photos | ItemDBController
-| Populates screen with the selected items info | Scanner|  
-||| Item                                                     
+| Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>     tags, and photos | ItemDBController
+| Populates screen with the selected item's info | Scanner|  
+| Makes requests to ItemDBController to edit/delete an item || Item                                                     
 
 
 ## ItemAddActivity
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags for item | 
+| Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags, photos for item | Item
 | Request Item to be added | Scanner|  
-||ItemDBController|
-||| Item
+| Makes requests to ItemDBController to add an item | ItemDBController |
+
 
 ##ItemDBController
 | Responsibilities | Collaborators |
@@ -78,23 +76,14 @@
 ##ItemDBConnector
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Inializes DB      | ItemDBController |
-
-## Tags
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| filter tags      | Item          |
-| sort tags
-| store and manage define tags
-| assign or remove tags to/from items
+| Initializes DB   | ItemDBController |
 
 ## Photos
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| attach photos to items      | Item          |
-| store and manage photos
-| (maybe photo to search for items?)
-
+| Attach photos to items | Item |
+| Store and manage photos
+| Access and select from gallery |
 
 ## Scanner
 | Responsibilities | Collaborators |
