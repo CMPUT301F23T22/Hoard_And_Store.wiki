@@ -9,33 +9,33 @@
 ||| ItemDB 
 
 ## UserProfile
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| store and validate user details(like username) | owner |
+| Responsibilities                                 | Collaborators |
+| ------------------------------------------------ | ------------- |
+| store and validate user details(like username)   | owner |
 
 ## Item
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Purchase Date    | ItemsListActivity
-| Item Description | 
-| Make | 
-| Model
-| Serial #
+| Responsibilities | Collaborators          |
+| ---------------- | ---------------------- |
+| Purchase Date    | ItemsListActivity      |
+| Item Description | ItemDB                 |
+| Make             | Item                   |
+| Model            | ItemEditDeleteActivity |
+| Serial #         | ItemAddActivity        |
 | Value
 | Comment   
 | one or more tags 
 | photos
 
 ## ItemsListActivity
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Displays each item’s Purchase date, Description, Value, Tags, make and model | Item
-| totals the estimated value of SHOWN items in the list of items | tags
-| Request item list be sorted from ItemDBConnector (sort by tags, <br/>date, description, make, or value) | ItemDBController
-| Create a filter request to ItemDBController for certain tags, make, <br/>date range, description keywords
-| Navigate to edit activity | |
-| Bulk Delete items (request to ItemDBController | |
-| Navigate to Add activity | | 
+| Responsibilities                                                                                          | Collaborators    |
+| -------------------------------------------------------------------------------------------------------   | ---------------- |
+| Displays each item’s Purchase date, Description, Value, Tags, make and model                              | Item             |
+| totals the estimated value of SHOWN items in the list of items                                            | ItemDBController |
+| Request item list be sorted from ItemDBConnector (sort by tags, <br/>date, description, make, or value)   |                  |
+| Create a filter request to ItemDBController for certain tags, make, <br/>date range, description keywords |                  |
+| Navigate to edit activity                                                                                 |                  |
+| Bulk Delete items (request to ItemDBController                                                            |                  |
+| Navigate to Add activity                                                                                  |                  | 
 
 
 
