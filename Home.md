@@ -17,4 +17,9 @@ Welcome to the Hoard_And_Store wiki!
 
 ## Project Milestones
 * Part 1: [Team](https://github.com/CMPUT301F23T22/Hoard_And_Store/blob/main/doc/team.txt)
-* Part 2: [Product Backlog](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues), [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups), [CRC cards: Object-Oriented Analysis](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC-Cards)
+* Part 2: [Product Backlog](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues), [User Interface Mockups and Storyboard Sequences]
+* Part 3: halfway point
+* Part 4: final checkpoint
+(https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups), [CRC cards: Object-Oriented Analysis]
+
+(https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC-Cards)
