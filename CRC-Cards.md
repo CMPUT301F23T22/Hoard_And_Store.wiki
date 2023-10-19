@@ -55,7 +55,7 @@
 | Makes requests to ItemDBController to add an item | ItemDBController |
 
 
-##ItemDBController
+## ItemDBController
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Update Item list when operations are performed | ItemDBConnector
@@ -66,7 +66,7 @@
 | Filters current item list with filter request ||
 | Data validation for DB writes ||
 
-##ItemDB
+## ItemDB
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Read Items from Firebase      | ItemDBController |
