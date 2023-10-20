@@ -10,3 +10,4 @@ On Figma with "Story Board Use Case Flows" page name
 <img width="297" alt="bulkSelect" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f0a2fea0-70b5-4c34-9af5-97a207a844b5"><b/>
 <img width="306" alt="edit" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/effc1639-d219-4288-aada-60215b8d6d97"><b/>
 <img width="362" alt="sortfilter" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f153ad63-7dae-42fe-98f7-8d16c298823e"><b/>
+<img width="483" alt="image" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/ce99be43-73d8-4979-9e8a-e0e91a0a2398">
