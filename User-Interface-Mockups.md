@@ -1,5 +1,5 @@
-https://www.figma.com/file/FdwvsZwZxUY6h3WgnRE9br/UI-mockup---screens?type=design&node-id=0%3A1&mode=design&t=KQCk90Y4AjvXwpZw-1
 ## Story Board Screen Descriptions
-On Figma the "Story Board Screen Descriptions" page name
+![UI mockup screens (1)](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/1921c456-9a2f-490c-82ce-f901353b89fb)
+
 ## Story Board Use Case Flows
 On Figma with "Story Board Use Case Flows" page name
