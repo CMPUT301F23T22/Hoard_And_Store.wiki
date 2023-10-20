@@ -1,9 +1,9 @@
 # CRC Cards
 
-## Owner
+## User
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Household and owner details | UserProfile |
+| Household and user details | UserProfile |
 | manage items | Items
 | manage itemslists | ItemsListActivity
 ||| ItemDB 
@@ -11,7 +11,7 @@
 ## UserProfile
 | Responsibilities                                 | Collaborators |
 | ------------------------------------------------ | ------------- |
-| store and validate user details(like username)   | owner |
+| store and validate user details(like username)   | User |
 
 ## Item
 | Responsibilities | Collaborators          |
