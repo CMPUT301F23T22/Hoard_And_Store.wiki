@@ -5,9 +5,14 @@
 On Figma with "Story Board Use Case Flows" page name
 
 
-<img width="374" alt="add" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/3a6fbff9-0603-4b6f-b11a-e6bcfe0d1c1a">
-<img width="317" alt="bulkDel" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/64787d3c-fb25-4e66-933d-ef40180a7f93"><b/>
-<img width="297" alt="bulkSelect" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f0a2fea0-70b5-4c34-9af5-97a207a844b5"><b/>
-<img width="306" alt="edit" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/effc1639-d219-4288-aada-60215b8d6d97"><b/>
-<img width="362" alt="sortfilter" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f153ad63-7dae-42fe-98f7-8d16c298823e"><b/>
-<img width="483" alt="image" src="https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/ce99be43-73d8-4979-9e8a-e0e91a0a2398">
+![Add](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/5393e326-8bc8-4ceb-b7b3-09b300f27d44)
+
+![Edit](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f27fdf23-2912-4bda-8c51-3713684022c1)
+
+![Sort Filter](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/b08767d9-baa4-48e9-80e6-0449d95abbac)
+
+![Bulk Delete](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/ad8aa00f-54ad-4006-8222-e0c32d6027ec)
+
+![Bulk Select](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/bf9ff709-cfc4-4655-b53d-f1f62c4f2eee)
+
+![Add new tag](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/7235c7cb-8422-4f1e-8233-f07aaf94ea61)
