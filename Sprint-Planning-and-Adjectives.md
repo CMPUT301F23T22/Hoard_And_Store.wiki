@@ -1,0 +1,16 @@
+## Sprint 1 - October 24 - October 31
+
+Goals: 
+1. Flesh Out CRC cards and make sure everyone is on the same page of the High level overview of the system design
+2. Export most of our UI screen into android project
+3. First sprint is to implement most of the absolute basic functionality of the app including the Item Database and connector classes.
+Adding deleting and editing an item is the main goal for this sprint
+## User Stories
+* [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
+* [US 01.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/8)
+* [US 01.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/15)
+* [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14)
+* [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16)
+
+Maybe this one too? we are already doing bulk delete so the functionality to do select multiple items can be shared here or do it next sprint and rely heavilly from what we did for bulk delete.
+* [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
