@@ -5,7 +5,7 @@ Goals:
 2. Export most of our UI screen into android project
 3. First sprint is to implement most of the absolute basic functionality of the app including the Item Database and connector classes.
 Adding deleting and editing an item is the main goal for this sprint
-## User Stories
+# User Stories
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [US 01.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/8)
 * [US 01.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/15)
