@@ -1,4 +1,4 @@
-### Sprint 1 - October 24 - October 31
+# Sprint 1 - October 24 - October 31
 
 Goals: 
 1. Flesh Out CRC cards and make sure everyone is on the same page of the High level overview of the system design
