@@ -43,7 +43,7 @@
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
 | Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>     tags, and photos | ItemDBController
-| Populates screen with the selected item's info | Scanner|  
+| Populates screen with the selected item's info | |  
 | Makes requests to ItemDBController to edit/delete an item || Item                                                     
 
 
@@ -51,7 +51,7 @@
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
 | Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags, photos for item | Item
-| Request Item to be added | |  
+| Request Item to be added | Scanner|  
 | Makes requests to ItemDBController to add an item | ItemDBController |
 
 
