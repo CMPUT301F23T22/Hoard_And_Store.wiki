@@ -51,7 +51,7 @@
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
 | Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags, photos for item | Item
-| Request Item to be added | Scanner|  
+| Request Item to be added | |  
 | Makes requests to ItemDBController to add an item | ItemDBController |
 
 
