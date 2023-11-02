@@ -25,6 +25,7 @@
 | Comment   
 | one or more tags 
 | photos
+| UUID
 
 ## ItemsListActivity
 | Responsibilities                                                                                          | Collaborators    |
