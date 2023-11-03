@@ -19,3 +19,23 @@ Adding deleting and editing an item is the main goal for this sprint
 
 Maybe this one too? we are already doing bulk delete so the functionality to do select multiple items can be shared here or do it next sprint and rely heavilly from what we did for bulk delete.
 * [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
+
+# Sprint 1 - Nov 1 - Nov 7
+
+Goals: 
+1. Flesh Out CRC cards and make sure everyone is on the same page of the High level overview of the system design
+2. Export most of our UI screen into android project
+3. First sprint is to implement most of the absolute basic functionality of the app including the Item Database and connector classes.
+Adding deleting and editing an item is the main goal for this sprint
+## User Stories
+* [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14)
+* [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
+* [US 02.07.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/22)
+* [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17)
+* [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
+* [US 02.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/19)
+* [US 02.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/20)
+* [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21)
+* [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
+* [US 03.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/12)
+* [US 03.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/13)
