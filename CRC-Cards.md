@@ -92,5 +92,11 @@
 | convent images into Item objects | items |
 | Scan barcodes | |
 | Scan ||
-     
+
+## Tags
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Define tags | items |
+| Store and and manage tags | |
+
 
