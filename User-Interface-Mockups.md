@@ -1,10 +1,8 @@
 ## Story Board Screen Descriptions
-![UI mockup screens (1)](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/1921c456-9a2f-490c-82ce-f901353b89fb)
+![UI mockup - screens](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/5bb5b292-267d-4534-b606-c8b2d617f51b)
+
 
 ## Story Board Use Case Flows
-On Figma with "Story Board Use Case Flows" page name
-
-
 ![Add](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/5393e326-8bc8-4ceb-b7b3-09b300f27d44)
 
 ![Edit](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f27fdf23-2912-4bda-8c51-3713684022c1)
