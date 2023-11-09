@@ -3,14 +3,9 @@
 
 
 ## Story Board Use Case Flows
-![Add](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/5393e326-8bc8-4ceb-b7b3-09b300f27d44)
 
-![Edit](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/f27fdf23-2912-4bda-8c51-3713684022c1)
-
-![Sort Filter](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/b08767d9-baa4-48e9-80e6-0449d95abbac)
-
-![Bulk Delete](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/ad8aa00f-54ad-4006-8222-e0c32d6027ec)
-
-![Bulk Select](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/bf9ff709-cfc4-4655-b53d-f1f62c4f2eee)
-
-![Add new tag](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/90409941/7235c7cb-8422-4f1e-8233-f07aaf94ea61)
+![Add](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/bb33d5e0-cdf5-4477-b052-d9a091a8801d)
+![edit flow](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/7ca36f3c-459b-4596-a7bb-7b7ae1355b9e)
+![sort and filter flow](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/d87c192e-8548-4b61-bdf7-524885b1d496)
+![delete flow](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/d3ac4e57-b90b-400d-9860-c1f4e21d7700)
+![bulk tag flow](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/d2306ac3-3094-4188-93b5-9cd0db97675f)
