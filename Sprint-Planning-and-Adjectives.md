@@ -26,14 +26,14 @@ Goals:
 1. 
 Adding deleting and editing an item is the main goal for this sprint
 ## User Stories
-* [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14)
-* [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
-* [US 02.07.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/22)
-* [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17)
-* [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
-* [US 02.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/19)
-* [US 02.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/20)
-* [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21)
-* [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
-* [US 03.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/12)
-* [US 03.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/13)
+* [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14) Planned Work: deepak/aziz
+* [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11) Planned Work: Bassam
+* [US 02.07.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/22) Planned Work: Logan
+* [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17) Planned Work: Jugal
+* [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18) Planned Work: Bassam/Logan
+* [US 02.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/19) Planned Work: Logan/Son
+* [US 02.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/20) Planned Work: Son
+* [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21) Planned Work: Son
+* [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10) Planned Work: deepak/aziz
+* [US 03.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/12) Planned Work: Logan
+* [US 03.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/13) Planned Work: deepak/aziz
