@@ -18,9 +18,9 @@
 | ---------------- | ---------------------- |
 | Purchase Date    | ItemsListActivity      |
 | Item Description | ItemDB                 |
-| Make             | Item                   |
-| Model            | ItemEditDeleteActivity |
-| Serial #         | ItemAddActivity        |
+| Make              | ItemEditDeleteActivity |
+| Model            | ItemAddActivity        |
+| Serial #        
 | Value
 | Comment   
 | one or more tags 
