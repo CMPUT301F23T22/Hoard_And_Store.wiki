@@ -25,6 +25,7 @@
 * Working on UI screens
 * Description
 
+
 ***
 
 ### Son
@@ -59,6 +60,7 @@
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [UML Class Diagram](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/UML-Class-Diagram)
 ### Jugal
+* 
 ### Son
 ### Bassam
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
