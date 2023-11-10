@@ -60,7 +60,10 @@
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [UML Class Diagram](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/UML-Class-Diagram)
 ### Jugal
-* 
+* [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17)
+* [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
+* [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16)
+* [Unit and UI Testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44)
 ### Son
 ### Bassam
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
