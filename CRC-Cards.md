@@ -20,8 +20,8 @@
 | Item Description | ItemDB                 |
 | Make              | ItemEditDeleteActivity |
 | Model            | ItemAddActivity        |
-| Serial #        
-| Value
+| Serial #         | Tag       |
+| Value            
 | Comment   
 | one or more tags 
 | photos
@@ -40,7 +40,7 @@
 
 
 
-## ItemEditDeleteActivity
+## ItemDetailsActivity
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
 | Displays an items date of purchase or acquisition, brief description, <br/>make, model, serial number (if applicable), estimated value, comment,<br/>     tags, and photos | ItemDBController
@@ -48,10 +48,10 @@
 | Makes requests to ItemDBController to edit/delete an item || Item                                                     
 
 
-## ItemAddActivity
+## AddEditItem
 | Responsibilities | Collaborators |
 | ----------------------------------------------------------------------- | ------------- |
-| Add date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags, photos for item | Item
+| Add/Edit date of purchase or acquisition, brief description, make, model, <br/>serial number (if applicable), estimated value, comment, tags, photos for item | Item
 | Request Item to be added | Scanner|  
 | Makes requests to ItemDBController to add an item | ItemDBController |
 
@@ -98,5 +98,7 @@
 | ---------------- | ------------- |
 | Define tags | items |
 | Store and and manage tags | |
+
+
 
 
