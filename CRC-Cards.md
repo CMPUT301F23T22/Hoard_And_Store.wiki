@@ -116,15 +116,6 @@
 | ---------------- | ------------- |
 | Define the onDatePicked method that must be implemented by listeners | - |
 
-## DataLoadCallBackTag
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Define the onDataLoaded method for when tag data is loaded | - |
-
-## DataLoadCallbackItem
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Define the onDataLoaded method for when item data is loaded | - |
 
 ## DetailsActivity
 | Responsibilities | Collaborators |
@@ -149,20 +140,6 @@
 | ---------------- | ------------- |
 | Define the onEstimatedValueChanged method to be implemented by listeners | - |
 
-## SelectionModeCallback
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Define selection mode change behaviors | - |
-
-## SumCallBack
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Define behaviors when the sum of item values changes | - |
-
-## ViewHolder
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Bind item data to the view | - |
 
 ## SortActivity
 | Responsibilities | Collaborators |
