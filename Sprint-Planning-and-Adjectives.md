@@ -20,10 +20,10 @@ Adding deleting and editing an item is the main goal for this sprint
 Maybe this one too? we are already doing bulk delete so the functionality to do select multiple items can be shared here or do it next sprint and rely heavilly from what we did for bulk delete.
 * [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
 
-# Sprint 1 - Nov 1 - Nov 7
+# Sprint 2 - Nov 1 - Nov 7
 
 Goals: 
-1. 
+
 Adding deleting and editing an item is the main goal for this sprint
 ## User Stories
 * [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14) Planned Work: deepak/aziz
@@ -31,9 +31,24 @@ Adding deleting and editing an item is the main goal for this sprint
 * [US 02.07.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/22) Planned Work: Logan
 * [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17) Planned Work: Jugal
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18) Planned Work: Bassam/Logan
-* [US 02.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/19) Planned Work: Logan/Son
+* [US 02.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/19) Planned Work: Logan
 * [US 02.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/20) Planned Work: Son
 * [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21) Planned Work: Son
 * [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10) Planned Work: deepak/aziz
 * [US 03.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/12) Planned Work: Logan
 * [US 03.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/13) Planned Work: deepak/aziz
+
+# Sprint 3 - Nov 8 - Nov 15
+
+Goals: Major Code clean up and any refactoring work to do, after halfway-checkpoint.
+Inital sprint days planned to complete carry over work that was not completed in the last Sprint
+
+Carry-Over (mainly code cleanup/small bugs):
+* [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
+* [US 03.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/12) 
+* [US 02.04.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/19) 
+
+## User Stories
+Not Completed due to ambitious half-way checkpoint
+* [US 03.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/13) Planned Work: deepak/aziz
+
