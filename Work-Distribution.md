@@ -60,7 +60,7 @@
 ### Jugal
 ### Son
 ### Bassam
-* [US 02.03.01 (Most of it)](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
-* [US 03.03.01 (Most of it)](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
+* [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
+* [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
 
 
