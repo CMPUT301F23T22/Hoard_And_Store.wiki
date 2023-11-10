@@ -51,15 +51,16 @@
 * [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [Updated User Interface Mockups](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups)
-
-
 ### Aziz
+* [US 01.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/8)
+* [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14)
+* [US 03.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/9)
+* [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
+* [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 ### Jugal
 ### Son
 ### Bassam
 * [US 02.03.01 (Most of it)](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
 * [US 03.03.01 (Most of it)](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
-* [US 03.02.01 (copied it to make possible from selection mode)](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
-* [US 03.01.01 (didn't work on the functionality itself but made it possible to create tags when in selection mode)](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/9)
 
 
