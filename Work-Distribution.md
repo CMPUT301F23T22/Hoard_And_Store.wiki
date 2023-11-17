@@ -59,7 +59,7 @@
 * [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [UML Class Diagram](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/UML-Class-Diagram)
-* [Updated CRC cards](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC cards)
+* [Updated CRC cards](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC-Cards)
 ### Jugal
 * [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17)
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
