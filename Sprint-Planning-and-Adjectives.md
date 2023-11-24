@@ -52,3 +52,13 @@ Carry-Over (mainly code cleanup/small bugs):
 Not Completed due to ambitious half-way checkpoint
 * [US 03.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/13) Planned Work: deepak/aziz
 
+# Sprint 4 - Nov 21 - Nov 28
+* [US 06.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/28)
+* [US 04.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/23)
+* [US 04.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/25)
+* [US 05.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/26)
+* [US 05.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/27)
+* [US 04.02.01]https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/24
+
+
+
