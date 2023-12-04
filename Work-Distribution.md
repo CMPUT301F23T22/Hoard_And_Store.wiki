@@ -86,5 +86,17 @@
 ### Son
 ### Bassam
 
+# Overall Work contributions (talk about the things you did not the user stories)
+
+### Logan
+
+### Deepak
+
+### Aziz
+
+### Jugal
+
+### Son
+### Bassam
 
 
