@@ -67,7 +67,12 @@
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16)
 * [Unit and UI Testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44)
+
 ### Son
+- [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21#issue-1943482272)
+- [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16#issue-1943480100)
+- [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7#issue-1943442615)
+- [UI testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44#issue-1973276300)
 
 ### Bassam
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
@@ -97,6 +102,9 @@
 * Update UI Diagrams and Userflow
 
 ### Son
+
+
+
 ### Bassam
 * [US 05.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/26)
 * Update Userflow and UI diagrams
