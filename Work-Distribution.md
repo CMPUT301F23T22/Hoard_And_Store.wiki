@@ -93,7 +93,7 @@
 ### Son
 ### Bassam
 
-# Overall Work contributions (talk about the things you did not the user stories)
+# Overall Work contributions (talk about the things you did and the user stories)
 
 ### Logan
 
