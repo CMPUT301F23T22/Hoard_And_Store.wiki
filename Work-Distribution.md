@@ -86,6 +86,7 @@
 * [US 04.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/25)
 * JavaDOC
 * Code Clean up
+* UI Flow
 
 ### Aziz
 
@@ -102,6 +103,7 @@
 - UI testing
 
 ### Deepak
+- features like photo uploads, and the ability to add, edit Items, and tag content, alongside significant UI enhancements for a more user-friendly experience.
 
 ### Aziz
 
