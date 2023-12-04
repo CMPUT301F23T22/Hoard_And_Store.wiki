@@ -91,6 +91,10 @@
 ### Aziz
 
 ### Jugal
+* [US 04.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/25)
+* [Unit Test](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44)
+* Javadoc
+* Update UI Diagrams and Userflow
 
 ### Son
 ### Bassam
