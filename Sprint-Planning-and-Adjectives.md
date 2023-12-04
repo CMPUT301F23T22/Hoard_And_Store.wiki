@@ -61,7 +61,7 @@ Goals: finish up our Back log!
 * [US 05.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/27)
 * [US 04.02.01]https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/24
 
-# Sprint 4 - Nov 28 - Dec 4
+# Sprint 5 - Nov 28 - Dec 4
 Goals: carry over work and last minute cleaning up
 
 carry
