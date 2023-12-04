@@ -1,1 +1,2 @@
-![hoard-store_UML](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/74440953/43e8164c-6125-4a89-8dfb-e09c5c4dbaad)
+
+![image](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/74440953/4bcd9466-d4ed-41a4-8acd-4173f124cd04)
