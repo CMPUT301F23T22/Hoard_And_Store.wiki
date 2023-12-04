@@ -102,8 +102,9 @@
 * Update UI Diagrams and Userflow
 
 ### Son
-
-
+- [US 04.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/24#issue-1943494117)
+- [US 04.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/23#issue-1943493950)
+- [UI testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44#issue-1973276300)
 
 ### Bassam
 * [US 05.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/26)
