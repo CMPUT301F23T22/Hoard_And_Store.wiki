@@ -94,6 +94,9 @@
 
 ### Son
 ### Bassam
+* [US 05.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/26)
+* Update Userflow and UI diagrams
+* Comments
 
 # Overall Work contributions (talk about the things you did and the user stories)
 
@@ -111,5 +114,8 @@
 
 ### Son
 ### Bassam
+- Did bulk delete implementation including the UI
+- Did the serial scanning function
+- Helped with UI diagrams
 
 
