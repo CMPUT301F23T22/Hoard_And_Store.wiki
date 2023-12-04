@@ -73,6 +73,7 @@
 - [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16#issue-1943480100)
 - [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7#issue-1943442615)
 - [UI testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44#issue-1973276300)
+- Comments/Javadoc
 
 ### Bassam
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
@@ -105,6 +106,7 @@
 - [US 04.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/24#issue-1943494117)
 - [US 04.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/23#issue-1943493950)
 - [UI testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44#issue-1973276300)
+- Comments/Javadoc
 
 ### Bassam
 * [US 05.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/26)
@@ -129,7 +131,9 @@
 - Did the total value display and it's UI
 
 ### Son
-- [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21#issue-1943482272)
+- Worked on filter, upload photo, create item and UI testing
+- Helping other debugging
+- Comment/Javadoc
 
 ### Bassam
 - Did bulk delete implementation including the UI
