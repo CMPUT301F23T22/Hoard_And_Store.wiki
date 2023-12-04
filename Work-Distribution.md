@@ -66,6 +66,8 @@
 * [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16)
 * [Unit and UI Testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44)
 ### Son
+
+
 ### Bassam
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
 * [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
@@ -78,6 +80,10 @@
 * UI tests for account auth
 
 ### Deepak
+* [US 04.01.01] https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/23
+* [US 04.02.01] https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/24
+* [US 04.03.01] https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/25
+* JavaDOC
 
 ### Aziz
 
