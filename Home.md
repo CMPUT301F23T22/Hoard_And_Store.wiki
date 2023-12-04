@@ -21,5 +21,5 @@ Welcome to the Hoard_And_Store wiki!
 (https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups), [CRC cards: Object-Oriented Analysis]
 (https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC-Cards)
 
-* Part 3: halfway point
-* Part 4: final checkpoint
+* Part 3: Halfway point
+* Part 4: Final checkpoint
