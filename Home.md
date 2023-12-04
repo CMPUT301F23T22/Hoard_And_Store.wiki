@@ -38,7 +38,7 @@ Welcome to the Hoard_And_Store wiki!
 * [UML Class Diagram Halfway Point](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/UML-Class-Diagram-Halfway-Point)
 ## Part 4: Final checkpoint
 * [Product Backlog](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues)
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups)
+* [User Interface Mockups Final](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups-Final)
 * [CRC cards: Object-Oriented Analysis](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC-Cards)
 * [Sprint Planning and Adjectives](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/Sprint-Planning-and-Adjectives)
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T22/projects/1)
