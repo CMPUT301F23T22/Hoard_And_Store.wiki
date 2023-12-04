@@ -123,6 +123,9 @@
 ### Aziz
 
 ### Jugal
+- Worked on unit test, helped with javadoc, helped with UI Diagrams and Userflow.
+- Worked on adding items, deleting and editing photos.
+- Did the total value display and it's UI
 
 ### Son
 - [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21#issue-1943482272)
