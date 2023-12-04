@@ -70,4 +70,21 @@
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
 * [US 03.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/11)
 
+# Part 4
+### Logan
+* [US 06.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/28)
+* Code cleanup
+* Commenting
+* UI tests for account auth
+
+### Deepak
+
+### Aziz
+
+### Jugal
+
+### Son
+### Bassam
+
+
 
