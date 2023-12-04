@@ -45,6 +45,7 @@
 * [US 02.07.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/22)
 * [US 02.05.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/20)
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
+
 ### Deepak
 * [US 01.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/8)
 * [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14)
@@ -52,21 +53,21 @@
 * [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [Updated User Interface Mockups](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/User-Interface-Mockups)
+
 ### Aziz
-* [US 01.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/8)
 * [US 01.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/14)
+* [US 01.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/8)
 * [US 03.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/9)
 * [US 03.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/10)
-* [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [UML Class Diagram](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/UML-Class-Diagram)
 * [Updated CRC cards](https://github.com/CMPUT301F23T22/Hoard_And_Store/wiki/CRC-Cards)
+
 ### Jugal
 * [US 02.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/17)
 * [US 01.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/7)
 * [US 02.01.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/16)
 * [Unit and UI Testing](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/44)
 ### Son
-
 
 ### Bassam
 * [US 02.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/18)
