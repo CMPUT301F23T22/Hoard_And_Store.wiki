@@ -97,6 +97,9 @@
 # Overall Work contributions (talk about the things you did and the user stories)
 
 ### Logan
+- designed most of the backend database interactions for the various queries/interaction that were needed
+- Final polishing to ensure things worked as expected
+- UI testing
 
 ### Deepak
 
