@@ -85,6 +85,7 @@
 * [US 04.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/24)
 * [US 04.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/25)
 * JavaDOC
+* Code Clean up
 
 ### Aziz
 
