@@ -113,6 +113,8 @@
 ### Jugal
 
 ### Son
+- [US 02.06.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/21#issue-1943482272)
+
 ### Bassam
 - Did bulk delete implementation including the UI
 - Did the serial scanning function
