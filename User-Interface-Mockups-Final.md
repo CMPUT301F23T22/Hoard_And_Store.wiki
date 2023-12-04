@@ -1,6 +1,5 @@
 ## Story Board Screen Descriptions
-![UI mockup - screens](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/5bb5b292-267d-4534-b606-c8b2d617f51b)
-
+![UI mockup - screens (1)](https://github.com/CMPUT301F23T22/Hoard_And_Store/assets/73729890/b162166a-8cc7-4fb2-ae0a-80646de919f7)
 
 ## Story Board Use Case Flows
 
