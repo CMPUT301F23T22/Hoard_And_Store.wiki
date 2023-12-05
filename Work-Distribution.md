@@ -95,6 +95,8 @@
 * UI Flow
 
 ### Aziz
+* [US 05.02.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/27)
+* UML final checkpoint 
 
 ### Jugal
 * [US 04.03.01](https://github.com/CMPUT301F23T22/Hoard_And_Store/issues/25)
@@ -124,6 +126,8 @@
 - features like photo uploads, and the ability to add, edit Items, and tag content, alongside significant UI enhancements for a more user-friendly experience.
 
 ### Aziz
+- Worked on updating the UML, incorparating feedback from last checkpoint
+- work on barcode scanning and connecting it to the external Database lookup api
 
 ### Jugal
 - Worked on unit test, helped with javadoc, helped with UI Diagrams and Userflow.
